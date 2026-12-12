@@ -44,7 +44,6 @@ hardware/kicad/
   Sensors.kicad_sch                     BME280, light sensor, microphone
   User_Interface.kicad_sch              Buttons, OLED connector, breakout
   ESP32_Microcontroller_PCB.kicad_pcb   4-layer PCB layout
-  fp-lib-table, sym-lib-table           Project library tables
 docs/images/                            Board images
 ```
 
